@@ -1,0 +1,10 @@
+# Release gate: runs evals and blocks the merge below the threshold.
+# Filled in during Week 4.
+name: release-gate
+on: [pull_request]
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Evals not set up yet"

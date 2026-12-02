@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+rag/data/cache/
+*.sqlite
+*.db
+chroma/
+.terraform/
+*.tfstate*
